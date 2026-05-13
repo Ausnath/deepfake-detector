@@ -1,0 +1,7 @@
+deepfake_model.h5
+Datasets/
+media/
+__pycache__/
+*.pyc
+db.sqlite3
+training_results.png
